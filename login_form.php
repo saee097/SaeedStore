@@ -21,7 +21,7 @@ if (isset($_POST["login_user_with_product"])) {
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f7f6f2">
-	<title>Sign in | Khan Store</title>
+	<title>Sign in | Saeed Store</title>
 	<link rel="stylesheet" href="css/bootstrap.min.css">
 	<link rel="stylesheet" href="style.css">
 	<script src="js/jquery2.js"></script>
@@ -30,7 +30,7 @@ if (isset($_POST["login_user_with_product"])) {
 </head>
 <body class="storefront-page auth-page">
 	<header class="auth-header">
-		<a class="brand-lockup" href="index.php" aria-label="Khan Store home"><span class="brand-mark" aria-hidden="true">K</span><span>Khan<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a>
+		<a class="brand-lockup" href="index.php" aria-label="Saeed Store home"><span class="brand-mark" aria-hidden="true">S</span><span>Saeed<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a>
 		<a href="index.php" class="auth-back"><span aria-hidden="true">&larr;</span> <span>Back to the collection</span></a>
 	</header>
 	<main class="auth-main">
@@ -43,7 +43,7 @@ if (isset($_POST["login_user_with_product"])) {
 		</section>
 		<section class="auth-card-wrap" aria-labelledby="login-title">
 			<div class="auth-card">
-				<span class="eyebrow">YOUR KHAN STORE ACCOUNT</span>
+				<span class="eyebrow">YOUR SAEED STORE ACCOUNT</span>
 				<h2 id="login-title">Welcome back</h2>
 				<p class="auth-intro">Sign in with your email and password.</p>
 				<div id="e_msg" class="auth-feedback" role="alert" aria-live="polite" tabindex="-1"></div>
@@ -52,12 +52,12 @@ if (isset($_POST["login_user_with_product"])) {
 					<div class="auth-field"><label for="password">Password</label><div class="auth-password-field"><input type="password" class="form-control" name="password" id="password" placeholder="Enter your password" autocomplete="current-password" required><button class="password-toggle" type="button" data-password-toggle="password" aria-label="Show password" aria-pressed="false">Show</button></div></div>
 					<button type="submit" class="button button-primary button-block auth-submit"><span class="button-label">Sign in</span><span aria-hidden="true">&rarr;</span></button>
 				</form>
-				<p class="auth-switch">New to Khan Store? <a href="customer_registration.php?register=1">Create an account</a></p>
+				<p class="auth-switch">New to Saeed Store? <a href="customer_registration.php?register=1">Create an account</a></p>
 			</div>
 			<div class="auth-assurance"><span aria-hidden="true">&#10022;</span> Your account keeps orders and bag together.</div>
 		</section>
 	</main>
-	<footer class="auth-footer"><span>&copy; <?php echo date('Y'); ?> Khan Store</span><span>Thoughtful finds for everyday living</span></footer>
+	<footer class="auth-footer"><span>&copy; <?php echo date('Y'); ?> Saeed Store</span><span>Thoughtful finds for everyday living</span></footer>
 	<div class="wait overlay" aria-hidden="true"><div class="loader" role="status" aria-label="Signing in"></div></div>
 </body>
 </html>

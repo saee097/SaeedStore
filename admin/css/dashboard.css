@@ -105,7 +105,7 @@ body {
   box-shadow: 0 0 0 3px rgba(255, 255, 255, .25);
 }
 
-/* Khan Store admin workspace */
+/* Saeed Store admin workspace */
 :root{--admin-ink:#202820;--admin-muted:#777f75;--admin-line:#e5e9e1;--admin-green:#344f3b;--admin-paper:#f5f6f2;--admin-white:#fff}
 html,body{min-height:100%;background:var(--admin-paper);color:var(--admin-ink);font-family:Inter,"Segoe UI",Arial,sans-serif}
 .navbar.fixed-top{height:64px;padding:0 22px;background:#fff!important;border-bottom:1px solid var(--admin-line);box-shadow:0 2px 12px rgba(27,38,27,.04)!important}

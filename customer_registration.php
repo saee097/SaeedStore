@@ -15,7 +15,7 @@ if (!isset($_GET["register"])) {
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f7f6f2">
-	<title>Create an account | Khan Store</title>
+	<title>Create an account | Saeed Store</title>
 	<link rel="stylesheet" href="css/bootstrap.min.css">
 	<link rel="stylesheet" href="style.css">
 	<script src="js/jquery2.js"></script>
@@ -24,7 +24,7 @@ if (!isset($_GET["register"])) {
 </head>
 <body class="storefront-page auth-page">
 	<header class="auth-header">
-		<a class="brand-lockup" href="index.php" aria-label="Khan Store home"><span class="brand-mark" aria-hidden="true">K</span><span>Khan<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a>
+		<a class="brand-lockup" href="index.php" aria-label="Saeed Store home"><span class="brand-mark" aria-hidden="true">S</span><span>Saeed<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a>
 		<a href="index.php" class="auth-back"><span aria-hidden="true">&larr;</span> <span>Back to the collection</span></a>
 	</header>
 	<main class="auth-main auth-register">
@@ -37,7 +37,7 @@ if (!isset($_GET["register"])) {
 		</section>
 		<section class="auth-card-wrap" aria-labelledby="register-title">
 			<div class="auth-card">
-				<span class="eyebrow">YOUR KHAN STORE ACCOUNT</span>
+				<span class="eyebrow">YOUR SAEED STORE ACCOUNT</span>
 				<h2 id="register-title">Create your account</h2>
 				<p class="auth-intro">A few details and you are ready to explore.</p>
 				<div id="signup_msg" class="auth-feedback" role="alert" aria-live="polite" tabindex="-1"></div>
@@ -59,7 +59,7 @@ if (!isset($_GET["register"])) {
 			<div class="auth-assurance"><span aria-hidden="true">&#10022;</span> Your account keeps orders and bag together.</div>
 		</section>
 	</main>
-	<footer class="auth-footer"><span>&copy; <?php echo date('Y'); ?> Khan Store</span><span>Thoughtful finds for everyday living</span></footer>
+	<footer class="auth-footer"><span>&copy; <?php echo date('Y'); ?> Saeed Store</span><span>Thoughtful finds for everyday living</span></footer>
 	<div class="wait overlay" aria-hidden="true"><div class="loader" role="status" aria-label="Creating account"></div></div>
 </body>
 </html>

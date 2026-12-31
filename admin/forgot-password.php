@@ -64,7 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Reset admin password | Khan Store</title>
+	<title>Reset admin password | Saeed Store</title>
 	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
 	<style>
 		:root{color-scheme:light;--forest:#263d2c;--sage:#71856b;--paper:#f5f5f0;--ink:#26312a;--muted:#737c72;--line:#e4e8df}
@@ -78,7 +78,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
 	<main class="reset-card">
-		<div class="brand"><span class="brand-mark">K</span><span>Khan Store <small style="display:block;color:#8b9389;font:600 8px Arial,sans-serif;letter-spacing:.15em">ADMIN RECOVERY</small></span></div>
+		<div class="brand"><span class="brand-mark">S</span><span>Saeed Store <small style="display:block;color:#8b9389;font:600 8px Arial,sans-serif;letter-spacing:.15em">ADMIN RECOVERY</small></span></div>
 		<span class="eyebrow">ACCOUNT ACCESS</span>
 		<h1>Reset admin password</h1>
 		<p class="intro">Enter the admin email and choose a new password to restore access.</p>

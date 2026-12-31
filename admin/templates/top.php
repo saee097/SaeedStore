@@ -4,9 +4,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Manage the Khan Store catalogue, orders, and customers.">
-    <meta name="generator" content="Khan Store admin">
-    <title>Khan Store | Admin</title>
+    <meta name="description" content="Manage the Saeed Store catalogue, orders, and customers.">
+    <meta name="generator" content="Saeed Store admin">
+    <title>Saeed Store | Admin</title>
 
 
     <!-- Bootstrap core CSS -->

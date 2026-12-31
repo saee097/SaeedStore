@@ -12,7 +12,7 @@ include_once __DIR__ . '/templates/navbar.php';
 ?>
 <div class="container-fluid"><div class="row">
 	<?php $sidebarMainClass = 'admin-dashboard admin-customers'; include __DIR__ . '/templates/sidebar.php'; ?>
-	<div class="admin-page-heading"><div><span class="admin-eyebrow">KHAN STORE / PEOPLE</span><h1>Customers</h1><p>View customer details and keep account information up to date.</p></div><button type="button" class="admin-heading-link customer-add-button" data-admin-modal-target="#addCustomerModal"><span aria-hidden="true">+</span> Add customer</button></div>
+	<div class="admin-page-heading"><div><span class="admin-eyebrow">SAEED STORE / PEOPLE</span><h1>Customers</h1><p>View customer details and keep account information up to date.</p></div><button type="button" class="admin-heading-link customer-add-button" data-admin-modal-target="#addCustomerModal"><span aria-hidden="true">+</span> Add customer</button></div>
 	<div id="customer-edit-message" aria-live="polite"></div>
 	<section class="admin-panel customer-panel"><div class="admin-panel-heading"><div><h2>Customer accounts</h2><p>Personal information saved in customer profiles.</p></div></div>
 		<div class="table-responsive admin-dashboard-table"><table class="table"><thead><tr><th>#</th><th>Name</th><th>Email</th><th>Mobile</th><th>Address</th><th>Action</th></tr></thead><tbody id="customer_list"><tr><td colspan="6" class="admin-empty-row">Loading customer accounts…</td></tr></tbody></table></div>

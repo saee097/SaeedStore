@@ -6,7 +6,7 @@
     
     <?php include "./templates/sidebar.php"; ?>
 
-      <div class="admin-page-heading"><div><span class="admin-eyebrow">KHAN STORE / CATALOGUE</span><h1>Products</h1><p>Review inventory details and manage the products in your catalogue.</p></div><button type="button" data-admin-modal-target="#add_product_modal" class="admin-heading-link customer-add-button">+ Add product</button></div>
+      <div class="admin-page-heading"><div><span class="admin-eyebrow">SAEED STORE / CATALOGUE</span><h1>Products</h1><p>Review inventory details and manage the products in your catalogue.</p></div><button type="button" data-admin-modal-target="#add_product_modal" class="admin-heading-link customer-add-button">+ Add product</button></div>
       
       <div class="table-responsive">
         <table class="table table-striped table-sm">

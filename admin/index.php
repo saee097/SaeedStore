@@ -33,7 +33,7 @@ include __DIR__ . '/templates/navbar.php';
 ?>
 <div class="container-fluid"><div class="row">
 	<?php $sidebarMainClass = 'admin-dashboard'; include __DIR__ . '/templates/sidebar.php'; ?>
-		<div class="admin-page-heading"><div><span class="admin-eyebrow">KHAN STORE / OVERVIEW</span><h1>Store dashboard</h1><p>A clear view of orders, customers, and inventory.</p></div><a class="admin-heading-link" href="admins.php"><span data-feather="shield"></span> Manage admins</a></div>
+		<div class="admin-page-heading"><div><span class="admin-eyebrow">SAEED STORE / OVERVIEW</span><h1>Store dashboard</h1><p>A clear view of orders, customers, and inventory.</p></div><a class="admin-heading-link" href="admins.php"><span data-feather="shield"></span> Manage admins</a></div>
 		<?php if ($dashboardError !== ''): ?><div class="alert alert-danger" role="alert"><?php echo htmlspecialchars($dashboardError, ENT_QUOTES, 'UTF-8'); ?></div><?php endif; ?>
 		<section class="admin-stat-grid" aria-label="Store summary">
 			<article class="admin-stat-card"><div class="admin-stat-top"><span>Orders</span><span class="admin-stat-icon" data-feather="shopping-bag"></span></div><strong><?php echo number_format($stats['orders']); ?></strong><small>Unique transactions</small></article>

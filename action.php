@@ -243,7 +243,7 @@ if (isset($_POST["Common"])) {
 						'<article class="cart-line">
 								<input type="hidden" name="product_id[]" value="'.$product_id.'"/>
 								<input type="hidden" name="" value="'.$cart_item_id.'"/>
-								<div class="cart-item-product"><img src="product_images/'.rawurlencode($product_image).'" alt="'.htmlspecialchars($product_title, ENT_QUOTES, 'UTF-8').'"><span><small>KHAN STORE FIND</small><strong>'.htmlspecialchars($product_title, ENT_QUOTES, 'UTF-8').'</strong><span class="cart-item-price">'.CURRENCY.' '.number_format((float)$product_price, 2).'</span></span></div>
+								<div class="cart-item-product"><img src="product_images/'.rawurlencode($product_image).'" alt="'.htmlspecialchars($product_title, ENT_QUOTES, 'UTF-8').'"><span><small>SAEED STORE FIND</small><strong>'.htmlspecialchars($product_title, ENT_QUOTES, 'UTF-8').'</strong><span class="cart-item-price">'.CURRENCY.' '.number_format((float)$product_price, 2).'</span></span></div>
 								<div class="cart-quantity"><label class="sr-only" for="qty-'.$cart_item_id.'">Quantity</label><input id="qty-'.$cart_item_id.'" type="number" class="form-control qty" value="'.$qty.'" min="1" step="1" inputmode="numeric"></div>
 								<div class="cart-line-price"><span class="currency-value"><span>'.CURRENCY.'</span><input type="number" class="form-control price" value="'.$product_price.'" readonly aria-label="Unit price"></span></div>
 								<div class="cart-line-total"><span class="currency-value"><span>'.CURRENCY.'</span><input type="number" class="form-control total" value="'.$product_price.'" readonly aria-label="Line subtotal"></span></div>
@@ -261,7 +261,7 @@ if (isset($_POST["Common"])) {
 						</div></form>
 						<form action="https://www.sandbox.paypal.com/cgi-bin/webscr" method="post">
 							<input type="hidden" name="cmd" value="_cart">
-							<input type="hidden" name="business" value="shoppingcart@khanstore.com">
+							<input type="hidden" name="business" value="shoppingcart@saeedstore.com">
 							<input type="hidden" name="upload" value="1">';
 							  
 							$x=0;
@@ -278,8 +278,8 @@ if (isset($_POST["Common"])) {
 							  
 							echo   
 								'<input type="hidden" name="return" value="http://localhost/project1/payment_success.php"/>
-					                <input type="hidden" name="notify_url" value="http://localhost/KhanStore/payment_success.php">
-									<input type="hidden" name="cancel_return" value="http://localhost/KhanStore/cancel.php"/>
+					                <input type="hidden" name="notify_url" value="http://localhost/SaeedStore/payment_success.php">
+									<input type="hidden" name="cancel_return" value="http://localhost/SaeedStore/cancel.php"/>
 									<input type="hidden" name="currency_code" value="USD"/>
 									<input type="hidden" name="custom" value="'.$_SESSION["uid"].'"/>
 									<button type="submit" name="submit" class="button button-primary checkout-button">Continue to PayPal sandbox <span aria-hidden="true">→</span></button>

@@ -133,7 +133,7 @@ include __DIR__ . '/templates/navbar.php';
 ?>
 <div class="container-fluid"><div class="row">
 	<?php $sidebarMainClass = 'admin-dashboard admin-admins'; include __DIR__ . '/templates/sidebar.php'; ?>
-		<div class="admin-page-heading"><div><span class="admin-eyebrow">KHAN STORE / ACCESS</span><h1>Admins</h1><p>Review the accounts that can access store management.</p></div><div class="d-flex align-items-center" style="gap:12px"><span class="admin-count-badge"><?php echo count($admins); ?> accounts</span><button type="button" class="admin-heading-link customer-add-button" data-admin-modal-target="#addAdminModal">+ Add admin</button></div></div>
+		<div class="admin-page-heading"><div><span class="admin-eyebrow">SAEED STORE / ACCESS</span><h1>Admins</h1><p>Review the accounts that can access store management.</p></div><div class="d-flex align-items-center" style="gap:12px"><span class="admin-count-badge"><?php echo count($admins); ?> accounts</span><button type="button" class="admin-heading-link customer-add-button" data-admin-modal-target="#addAdminModal">+ Add admin</button></div></div>
 		<?php if ($loadError !== ''): ?><div class="alert alert-danger" role="alert"><?php echo htmlspecialchars($loadError, ENT_QUOTES, 'UTF-8'); ?></div><?php endif; ?>
 		<?php if (is_array($flash)): ?><div class="alert alert-<?php echo htmlspecialchars($flash['type'], ENT_QUOTES, 'UTF-8'); ?>" role="status"><?php echo htmlspecialchars($flash['text'], ENT_QUOTES, 'UTF-8'); ?></div><?php endif; ?>
 		<section class="admin-panel"><div class="admin-panel-heading"><div><h2>Other Admins</h2><p>Active admins can sign in. Inactive accounts are blocked at login; use View details to change access.</p></div></div>

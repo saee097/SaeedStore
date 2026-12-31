@@ -12,8 +12,8 @@ if (isset($_SESSION["uid"])) {
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f7f6f2">
-	<meta name="description" content="Discover everyday essentials and thoughtful finds at Khan Store.">
-	<title>Khan Store — Good things, thoughtfully found</title>
+	<meta name="description" content="Discover everyday essentials and thoughtful finds at Saeed Store.">
+	<title>Saeed Store — Good things, thoughtfully found</title>
 	<link rel="stylesheet" href="css/bootstrap.min.css">
 	<link rel="stylesheet" href="style.css">
 	<script src="js/jquery2.js"></script>
@@ -25,7 +25,7 @@ if (isset($_SESSION["uid"])) {
 	<div class="announcement-bar"><span>Thoughtful finds for everyday living</span><span class="announcement-note">Easy browsing · Friendly service · Secure checkout</span></div>
 	<header class="site-header">
 		<div class="site-header-inner">
-			<a class="brand-lockup" href="index.php" aria-label="Khan Store home"><span class="brand-mark">K</span><span>Khan<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a>
+			<a class="brand-lockup" href="index.php" aria-label="Saeed Store home"><span class="brand-mark">S</span><span>Saeed<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a>
 			<form class="search-form" role="search" onsubmit="return false">
 				<label class="sr-only" for="search">Search products</label>
 				<span class="search-icon" aria-hidden="true">⌕</span>
@@ -43,7 +43,7 @@ if (isset($_SESSION["uid"])) {
 							<div id="e_msg" aria-live="polite"></div>
 							<button type="submit" class="button button-primary button-block">Sign in</button>
 						</form>
-						<p class="account-create">New to Khan Store? <a href="customer_registration.php?register=1">Create an account</a></p>
+						<p class="account-create">New to Saeed Store? <a href="customer_registration.php?register=1">Create an account</a></p>
 					</div>
 				</div>
 			<a class="header-action cart-action" href="cart.php" aria-label="Open shopping cart"><span class="action-icon" aria-hidden="true">♧</span><span class="action-copy"><small>Your selection</small><strong>Cart <span class="badge">0</span></strong></span></a>
@@ -62,7 +62,7 @@ if (isset($_SESSION["uid"])) {
 			<section class="product-section" aria-labelledby="products-title"><div class="section-heading"><div><span class="eyebrow">A GOOD PLACE TO START</span><h2 id="products-title">The collection</h2><p>Useful pieces. Thoughtful details. A little joy in the everyday.</p></div><span class="results-note">Explore our favourites <span aria-hidden="true">✳</span></span></div><div id="product_msg" aria-live="polite"></div><div id="get_product" class="product-grid" aria-live="polite"><div class="loading-state"><span class="loading-spinner"></span><span>Finding your favourites…</span></div></div><nav class="pagination-wrap" aria-label="Product pages"><ul class="pagination" id="pageno"></ul></nav></section>
 		</div>
 	</main>
-	<footer class="site-footer"><a class="brand-lockup footer-brand" href="index.php"><span class="brand-mark">K</span><span>Khan<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a><p>Thoughtful finds for everyday living.</p><span>© <?php echo date('Y'); ?> Khan Store</span></footer>
+	<footer class="site-footer"><a class="brand-lockup footer-brand" href="index.php"><span class="brand-mark">S</span><span>Saeed<span class="brand-light">Store</span><small>GOOD THINGS, WELL FOUND</small></span></a><p>Thoughtful finds for everyday living.</p><span>© <?php echo date('Y'); ?> Saeed Store</span></footer>
 	<div class="wait overlay" aria-live="polite" aria-label="Loading"><div class="loader"></div></div>
 </body>
 </html>
