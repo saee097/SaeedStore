@@ -24,6 +24,19 @@ class Products
 {
 	
 	private $con;
+	private function storeProductImage($file){
+		$maxBytes = 2 * 1024 * 1024;
+		if (!isset($file['error'], $file['tmp_name'], $file['size']) || $file['error'] !== UPLOAD_ERR_OK) return ['error' => 'Choose a product image to upload.'];
+		if ($file['size'] < 1 || $file['size'] > $maxBytes) return ['error' => 'Product images must be smaller than 2 MB.'];
+		if (!is_uploaded_file($file['tmp_name'])) return ['error' => 'The uploaded image could not be verified.'];
+		$mime = (new finfo(FILEINFO_MIME_TYPE))->file($file['tmp_name']);
+		$extensions = ['image/jpeg' => 'jpg', 'image/png' => 'png'];
+		if (!isset($extensions[$mime])) return ['error' => 'Use a JPEG or PNG image.'];
+		$filename = bin2hex(random_bytes(16)) . '.' . $extensions[$mime];
+		$directory = dirname(__DIR__, 2) . '/product_images';
+		if (!is_dir($directory) || !is_writable($directory) || !move_uploaded_file($file['tmp_name'], $directory . '/' . $filename)) return ['error' => 'The image could not be saved. Check the product image folder permissions.'];
+		return ['filename' => $filename];
+	}
 
 	function __construct()
 	{
@@ -78,39 +91,20 @@ class Products
 								$file){
 
 
-		$fileName = $file['name'];
-		$fileNameAr= explode(".", $fileName);
-		$extension = end($fileNameAr);
-		$ext = strtolower($extension);
-
-		if ($ext == "jpg" || $ext == "jpeg" || $ext == "png") {
-			
-			//print_r($file['size']);
-
-			if ($file['size'] > (1024 * 2)) {
-				
-				$uniqueImageName = time()."_".$file['name'];
-				if (move_uploaded_file($file['tmp_name'], $_SERVER['DOCUMENT_ROOT']."/KhanStore/product_images/".$uniqueImageName)) {
-					
-					$q = $this->con->query("INSERT INTO `products`(`product_cat`, `product_brand`, `product_title`, `product_qty`, `product_price`, `product_desc`, `product_image`, `product_keywords`) VALUES ('$category_id', '$brand_id', '$product_name', '$product_qty', '$product_price', '$product_desc', '$uniqueImageName', '$product_keywords')");
-
-					if ($q) {
-						return ['status'=> 202, 'message'=> 'Product Added Successfully..!'];
-					}else{
-						return ['status'=> 303, 'message'=> 'Failed to run query'];
-					}
-
-				}else{
-					return ['status'=> 303, 'message'=> 'Failed to upload image'];
-				}
-
-			}else{
-				return ['status'=> 303, 'message'=> 'Large Image ,Max Size allowed 2MB'];
-			}
-
-		}else{
-			return ['status'=> 303, 'message'=> 'Invalid Image Format [Valid Formats : jpg, jpeg, png]'];
-		}
+		$image = $this->storeProductImage($file);
+		if (empty($image['filename'])) return ['status'=>303, 'message'=>$image['error']];
+		$categoryId = filter_var($category_id, FILTER_VALIDATE_INT);
+		$brandId = filter_var($brand_id, FILTER_VALIDATE_INT);
+		$quantity = filter_var($product_qty, FILTER_VALIDATE_INT);
+		$price = filter_var($product_price, FILTER_VALIDATE_INT);
+		if (!$categoryId || !$brandId || $quantity === false || $quantity < 0 || $price === false || $price < 0 || trim((string)$product_name) === '') return ['status'=>303, 'message'=>'Enter a valid product name, category, brand, price, and quantity.'];
+		$stmt = $this->con->prepare('INSERT INTO products (product_cat, product_brand, product_title, product_qty, product_price, product_desc, product_image, product_keywords) VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
+		if (!$stmt) return ['status'=>303, 'message'=>'The product could not be added. Please try again.'];
+		$stmt->bind_param('iisiisss', $categoryId, $brandId, $product_name, $quantity, $price, $product_desc, $image['filename'], $product_keywords);
+		$ok = $stmt->execute();
+		$stmt->close();
+		if (!$ok) @unlink(dirname(__DIR__, 2) . '/product_images/' . $image['filename']);
+		return $ok ? ['status'=>202, 'message'=>'Product added.'] : ['status'=>303, 'message'=>'The product could not be added. Please try again.'];
 
 	}
 
@@ -126,48 +120,16 @@ class Products
 										$file){
 
 
-		$fileName = $file['name'];
-		$fileNameAr= explode(".", $fileName);
-		$extension = end($fileNameAr);
-		$ext = strtolower($extension);
-
-		if ($ext == "jpg" || $ext == "jpeg" || $ext == "png") {
-			
-			//print_r($file['size']);
-
-			if ($file['size'] > (1024 * 2)) {
-				
-				$uniqueImageName = time()."_".$file['name'];
-				if (move_uploaded_file($file['tmp_name'], $_SERVER['DOCUMENT_ROOT']."/KhanStore/product_images/".$uniqueImageName)) {
-					
-					$q = $this->con->query("UPDATE `products` SET 
-										`product_cat` = '$category_id', 
-										`product_brand` = '$brand_id', 
-										`product_title` = '$product_name', 
-										`product_qty` = '$product_qty', 
-										`product_price` = '$product_price', 
-										`product_desc` = '$product_desc', 
-										`product_image` = '$uniqueImageName', 
-										`product_keywords` = '$product_keywords'
-										WHERE product_id = '$pid'");
-
-					if ($q) {
-						return ['status'=> 202, 'message'=> 'Product Modified Successfully..!'];
-					}else{
-						return ['status'=> 303, 'message'=> 'Failed to run query'];
-					}
-
-				}else{
-					return ['status'=> 303, 'message'=> 'Failed to upload image'];
-				}
-
-			}else{
-				return ['status'=> 303, 'message'=> 'Large Image ,Max Size allowed 2MB'];
-			}
-
-		}else{
-			return ['status'=> 303, 'message'=> 'Invalid Image Format [Valid Formats : jpg, jpeg, png]'];
-		}
+		$image = $this->storeProductImage($file);
+		if (empty($image['filename'])) return ['status'=>303, 'message'=>$image['error']];
+		$pid = filter_var($pid, FILTER_VALIDATE_INT); $categoryId = filter_var($category_id, FILTER_VALIDATE_INT); $brandId = filter_var($brand_id, FILTER_VALIDATE_INT);
+		$quantity = filter_var($product_qty, FILTER_VALIDATE_INT); $price = filter_var($product_price, FILTER_VALIDATE_INT);
+		if (!$pid || !$categoryId || !$brandId || $quantity === false || $quantity < 0 || $price === false || $price < 0 || trim((string)$product_name) === '') return ['status'=>303, 'message'=>'Enter valid product details.'];
+		$stmt = $this->con->prepare('UPDATE products SET product_cat = ?, product_brand = ?, product_title = ?, product_qty = ?, product_price = ?, product_desc = ?, product_image = ?, product_keywords = ? WHERE product_id = ?');
+		$stmt->bind_param('iisiisssi', $categoryId, $brandId, $product_name, $quantity, $price, $product_desc, $image['filename'], $product_keywords, $pid);
+		$ok = $stmt->execute(); $stmt->close();
+		if (!$ok) @unlink(dirname(__DIR__, 2) . '/product_images/' . $image['filename']);
+		return $ok ? ['status'=>202, 'message'=>'Product updated.'] : ['status'=>303, 'message'=>'The product could not be updated. Please try again.'];
 
 	}
 
@@ -180,26 +142,13 @@ class Products
 										$product_price,
 										$product_keywords){
 
-		if ($pid != null) {
-			$q = $this->con->query("UPDATE `products` SET 
-										`product_cat` = '$category_id', 
-										`product_brand` = '$brand_id', 
-										`product_title` = '$product_name', 
-										`product_qty` = '$product_qty', 
-										`product_price` = '$product_price', 
-										`product_desc` = '$product_desc',
-										`product_keywords` = '$product_keywords'
-										WHERE product_id = '$pid'");
-
-			if ($q) {
-				return ['status'=> 202, 'message'=> 'Product updated Successfully'];
-			}else{
-				return ['status'=> 303, 'message'=> 'Failed to run query'];
-			}
-			
-		}else{
-			return ['status'=> 303, 'message'=> 'Invalid product id'];
-		}
+		$pid = filter_var($pid, FILTER_VALIDATE_INT); $categoryId = filter_var($category_id, FILTER_VALIDATE_INT); $brandId = filter_var($brand_id, FILTER_VALIDATE_INT);
+		$quantity = filter_var($product_qty, FILTER_VALIDATE_INT); $price = filter_var($product_price, FILTER_VALIDATE_INT);
+		if (!$pid || !$categoryId || !$brandId || $quantity === false || $quantity < 0 || $price === false || $price < 0 || trim((string)$product_name) === '') return ['status'=>303, 'message'=>'Enter valid product details.'];
+		$stmt = $this->con->prepare('UPDATE products SET product_cat = ?, product_brand = ?, product_title = ?, product_qty = ?, product_price = ?, product_desc = ?, product_keywords = ? WHERE product_id = ?');
+		$stmt->bind_param('iisiissi', $categoryId, $brandId, $product_name, $quantity, $price, $product_desc, $product_keywords, $pid);
+		$ok = $stmt->execute(); $stmt->close();
+		return $ok ? ['status'=>202, 'message'=>'Product updated.'] : ['status'=>303, 'message'=>'The product could not be updated. Please try again.'];
 		
 	}
 
