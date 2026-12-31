@@ -1,56 +1,64 @@
 # SaeedStore | PHP & MySQL E-Commerce Platform
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SaeedStore-E--Commerce_Platform-0F766E?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/SaeedStore-E--Commerce_Platform-0F766E?style=for-the-badge\&logo=php\&logoColor=white)" alt="SaeedStore"/>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Active_Development-blue?style=for-the-badge](https://img.shields.io/badge/Status-Active_Development-blue?style=for-the-badge)" alt="Development Status"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SaeedStore-E--Commerce_Platform-0F766E?style=for-the-badge&logo=php&logoColor=white" alt="SaeedStore"/>
+  <img src="https://img.shields.io/badge/Status-Active_Development-blue?style=for-the-badge" alt="Project Status"/>
+</p>
 
-\<p align="center">   A PHP and MySQL-powered e-commerce storefront designed to provide a practical online shopping experience with customer account management and a dedicated administrator dashboard. \</p>
+<p align="center">
+  A practical e-commerce storefront built with PHP and MySQL, featuring a customer account area and an administrator dashboard for managing the application.
+</p>
 
-\<p align="center">   \<a href="[https://github.com/saee097](https://github.com/saee097)">     \<img src="[https://img.shields.io/badge/GitHub-SaeedStore-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-SaeedStore-181717?style=flat-square\&logo=github)" alt="GitHub"/>   \</a>   \<img src="[https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP"/>   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>   \<img src="[https://img.shields.io/badge/License-MIT-0F766E?style=flat-square](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)" alt="License"/> \</p>
+<p align="center">
+  <a href="https://github.com/saee097/SaeedStore">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github" alt="GitHub Repository"/>
+  </a>
+  <img src="https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/MySQL-8.0+-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MariaDB-10.4+-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/License-MIT-0F766E?style=flat-square" alt="License"/>
+</p>
 
 ---
 
 ## Overview
 
-**SaeedStore** is a PHP-based e-commerce application built with PHP and MySQL, providing an online storefront alongside customer account functionality and an administrative dashboard.
+**SaeedStore** is a PHP and MySQL-based e-commerce application developed to provide a straightforward online shopping experience alongside customer account functionality and administrative management.
 
-The application is designed to support product-related operations, customer account management, and administrative workflows through a centralized web interface.
+The application brings the storefront and administration area together in one PHP-powered platform. MySQL handles persistent application data, while PHP manages server-side processing and communication with the database.
 
-Its architecture uses PHP for server-side processing and MySQL for relational data storage, making it suitable for local development and deployment on PHP-compatible hosting environments.
+The project is structured for local development and can be deployed to hosting environments that support PHP and MySQL.
 
-### Project Highlights
+### What the project offers
 
-- PHP-based server-side application.
-- MySQL relational database integration.
-- Customer account area.
-- Dedicated administrator dashboard.
-- Database-driven application structure.
-- Product image and database backup considerations.
-- Environment-based application configuration.
-- Separate development and production environments.
-- Local development support.
-- Production hosting compatibility.
+- A customer-facing e-commerce storefront.
+- A dedicated customer account area.
+- An administrator dashboard.
+- MySQL database integration.
+- Database-driven application functionality.
+- Product image storage and management considerations.
+- Environment-based database configuration.
+- Separate development and production settings.
+- Support for local PHP development environments.
+- Deployment compatibility with PHP hosting and VPS environments.
 
 ---
 
 ## Table of Contents
 
 - [Overview](#overview)
-- [Project Highlights](#project-highlights)
 - [Technology Stack](#technology-stack)
-- [Features](#features)
+- [Core Features](#core-features)
 - [Application Architecture](#application-architecture)
 - [Database Architecture](#database-architecture)
-- [Customer Account System](#customer-account-system)
+- [Customer Account Area](#customer-account-area)
 - [Admin Dashboard](#admin-dashboard)
-- [Security](#security)
-- [Getting Started](#getting-started)
 - [Environment Configuration](#environment-configuration)
-- [Database Setup](#database-setup)
+- [Getting Started](#getting-started)
 - [Local Development](#local-development)
+- [Security](#security)
 - [Production Deployment](#production-deployment)
-- [Development Guidelines](#development-guidelines)
+- [Development Workflow](#development-workflow)
 - [Future Improvements](#future-improvements)
 - [Contributing](#contributing)
 - [License](#license)
@@ -60,285 +68,179 @@ Its architecture uses PHP for server-side processing and MySQL for relational da
 
 ## Technology Stack
 
-### Core Technologies
+The project uses a traditional PHP and MySQL stack, keeping server-side processing and database management straightforward.
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-8.0+-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>
-&#x20; \<img src="[https://img.shields.io/badge/MariaDB-10.4+-003545?style=flat-square&logo=mariadb&logoColor=white](https://img.shields.io/badge/MariaDB-10.4+-003545?style=flat-square\&logo=mariadb\&logoColor=white)" alt="MariaDB"/>
-\</p>
+### Backend and Database
 
-### Backend Development
+<p>
+  <img src="https://img.shields.io/badge/PHP-8.1+-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/MySQL-8.0+-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MariaDB-10.4+-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/MySQLi-Database_Connectivity-4479A1?style=flat-square" alt="MySQLi"/>
+</p>
 
-- PHP
-- MySQL
-- MySQLi database extension
-- Server-side request processing
-- Session-based authentication
+- PHP for backend development.
+- MySQL for relational data storage.
+- MySQLi for database connectivity.
+- Server-side request processing.
+- PHP session-based application functionality.
 
-### Development and Deployment Tools
+### Development Environment
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Apache-Web_Server-D22128?style=flat-square&logo=apache&logoColor=white](https://img.shields.io/badge/Apache-Web_Server-D22128?style=flat-square\&logo=apache\&logoColor=white)" alt="Apache"/>
-&#x20; \<img src="[https://img.shields.io/badge/XAMPP-Local_Development-FB7A24?style=flat-square&logo=xampp&logoColor=white](https://img.shields.io/badge/XAMPP-Local_Development-FB7A24?style=flat-square\&logo=xampp\&logoColor=white)" alt="XAMPP"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Apache-Web_Server-D22128?style=flat-square&logo=apache&logoColor=white" alt="Apache"/>
+  <img src="https://img.shields.io/badge/XAMPP-Local_Development-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP"/>
+  <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
 ---
 
-## Features
+## Core Features
 
 ### 1. E-Commerce Storefront
 
-A web-based storefront designed to provide customers with access to the store and its available shopping functionality.
+The storefront provides the customer-facing entry point to SaeedStore.
 
-Core application areas include:
-
-- Online storefront.
-- Product-related database integration.
-- Product image management.
-- Customer-facing website.
-- Server-side request handling.
+It is backed by PHP and MySQL, allowing the application to process requests and work with stored application data.
 
 ### 2. Customer Account Area
 
-A dedicated customer account section designed to provide authenticated users with access to their account-related functionality.
+SaeedStore includes a dedicated area for customer accounts.
 
-The account system is part of the application's customer-facing experience.
+Account-related functionality is handled within the PHP application, with server-side session handling playing an important role in protecting authenticated areas.
 
 ### 3. Administrator Dashboard
 
-A centralized administration interface for managing the application.
+The project includes a separate administrator dashboard for managing the application.
 
-The project includes a dedicated administrator dashboard and database-backed administrative functionality.
+Administrative access is an important part of the application structure and should remain protected through server-side authentication and authorization checks.
 
-### 4. Database Management
+### 4. Database Integration
 
-- MySQL database integration.
-- SQL database import.
-- Relational data storage.
-- Database connection configuration.
-- Database backup considerations.
+MySQL provides persistent storage for the application.
+
+The repository includes an SQL database export, making it possible to initialize the database without manually recreating the database structure.
+
+### 5. Development and Recovery Configuration
+
+The application supports separate development and production environments.
+
+A local administrator password recovery utility is available only in development mode and is restricted to localhost.
 
 ---
 
 ## Application Architecture
 
-The application follows a traditional PHP and MySQL architecture.
+SaeedStore uses a PHP-based server-side architecture with MySQL as its database.
+
+The following diagram illustrates the application's main components:
 
 ```text
-                 CUSTOMER / ADMIN
-                        |
-                        v
-                   WEB BROWSER
-                        |
-                        v
-                  PHP APPLICATION
-                        |
-             +----------+----------+
-             |                     |
-             v                     v
-        STOREFRONT            ADMIN DASHBOARD
-             |                     |
-             +----------+----------+
-                        |
-                        v
-                 SERVER-SIDE PHP
-                        |
-                        v
-                 DATABASE LAYER
-                        |
-                        v
-                  MYSQL DATABASE
-                        |
-                        v
-                APPLICATION DATA
+                  CUSTOMER / ADMIN
+                         |
+                         v
+                    WEB BROWSER
+                         |
+                         v
+                   PHP APPLICATION
+                         |
+              +----------+----------+
+              |                     |
+              v                     v
+         STORE FRONTEND        ADMIN DASHBOARD
+              |                     |
+              +----------+----------+
+                         |
+                         v
+                  SERVER-SIDE LOGIC
+                         |
+                         v
+                   DATABASE ACCESS
+                         |
+                         v
+                    MYSQL / MARIADB
+                         |
+                         v
+                   STORED APP DATA
 ```
 
-### Architectural Principles
+### Design Considerations
 
-- Server-side application processing.
-- Relational database integration.
-- Environment-based configuration.
-- Separation of customer and administrative interfaces.
-- Centralized database connectivity.
-- Secure production configuration.
+- PHP handles server-side application requests.
+- MySQL stores application data.
+- Customer and administrator areas have separate responsibilities.
+- Database credentials are supplied through environment configuration.
+- Development-only functionality is restricted from production use.
 
 ---
 
 ## Database Architecture
 
-The application uses **MySQL** as its primary relational database.
+SaeedStore uses **MySQL** as its primary database, with MariaDB supported as an alternative.
 
-The database structure is provided in:
+The database export is maintained in:
 
 ```text
 database/
 └── khanstore.sql
 ```
 
-### Database Setup
-
-The SQL dump contains the database structure and initial database content provided with the project.
-
-Import it into your MySQL or MariaDB server before running the application.
-
 ### Database Requirements
 
-| Component     | Requirement   |
-| ------------- | ------------- |
-| Database      | MySQL 8.0+    |
-| Alternative   | MariaDB 10.4+ |
-| PHP Extension | MySQLi        |
-| Database Host | Configurable  |
-| Database Name | khanstore     |
+| Component | Requirement |
+|---|---|
+| Primary database | MySQL 8.0+ |
+| Alternative database | MariaDB 10.4+ |
+| PHP extension | MySQLi |
+| Database name | `khanstore` |
+| Database host | Configurable |
+
+### Importing the Database
+
+The supplied SQL file provides the database structure and initial data needed to initialize the application.
+
+You can import it using the MySQL command-line client or phpMyAdmin.
+
+See [Database Setup](#database-setup) for instructions.
 
 ---
 
-## Customer Account System
+## Customer Account Area
 
-The application includes a customer account area.
+The customer account area provides a dedicated section for account-related interactions.
 
-This provides the foundation for authenticated customer interactions within the storefront.
+Because account functionality involves customer information, authentication and session validation should be handled on the server.
 
-Customer-related operations should be protected through appropriate server-side authentication and session validation.
+Any operation involving customer data should verify that the current user is authorized to access the requested information.
 
 ---
 
 ## Admin Dashboard
 
-SaeedStore includes a dedicated administrator dashboard.
+The administrator dashboard provides a separate interface for application management.
 
-The dashboard provides an administrative interface for the application.
+Access to administrative functionality should be restricted to authorized administrators.
 
-Administrative operations should be protected through server-side authentication and authorization rather than relying exclusively on frontend restrictions.
-
----
-
-## Security
-
-Security is an important consideration for both local development and production deployment.
-
-### Security Considerations
-
-| Security Area        | Recommendation                           |
-| -------------------- | ---------------------------------------- |
-| Database Credentials | Environment variables                    |
-| Database Access      | Dedicated database user                  |
-| Authentication       | Secure password handling                 |
-| Sessions             | Secure session configuration             |
-| Transport Security   | HTTPS                                    |
-| File Uploads         | File type and size validation            |
-| Database Queries     | Prepared statements                      |
-| Error Handling       | Disable detailed errors in production    |
-| Password Recovery    | Restrict development-only recovery tools |
-
-### Security Best Practices
-
-1. Never commit database passwords or production credentials.
-2. Never use the MySQL root account in production.
-3. Use prepared statements for database operations.
-4. Validate and sanitize user input.
-5. Use secure password hashing.
-6. Configure secure session cookies.
-7. Restrict administrator access.
-8. Validate product image uploads.
-9. Use HTTPS in production.
-10. Back up database and uploaded files regularly.
-
----
-
-## Getting Started
-
-Follow these instructions to set up SaeedStore locally.
-
-### Prerequisites
-
-Make sure you have installed:
-
-- PHP 8.1 or newer.
-- MySQL 8.0 or newer, or MariaDB 10.4 or newer.
-- PHP MySQLi extension.
-- Apache or another PHP-compatible web server.
-- Git.
-- Composer only if required by the project.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/saee097/SaeedStore.git
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd SaeedStore
-```
-
-### 3. Configure the Database
-
-Create a MySQL database named:
-
-```sql
-CREATE DATABASE khanstore;
-```
-
-Import the provided SQL file:
-
-```bash
-mysql -u root -p khanstore < database/khanstore.sql
-```
-
-For local XAMPP installations, you can alternatively import the SQL file through phpMyAdmin.
-
-### 4. Configure Environment Variables
-
-Configure the following variables in your web server environment:
-
-```env
-DB_HOST=localhost
-DB_NAME=khanstore
-DB_USER=root
-DB_PASSWORD=
-
-APP_ENV=development
-```
-
-The default database credentials are intended only for local development.
-
-### 5. Start the Application
-
-Make sure Apache and MySQL are running.
-
-For XAMPP:
-
-1. Start Apache.
-2. Start MySQL.
-3. Place the project inside the `htdocs` directory.
-4. Open your browser.
-
-```text
-http://localhost/SaeedStore/
-```
-
-Alternatively, use a PHP-enabled web server configured to serve the project root.
+Server-side permission checks are essential: hiding administrative links or pages in the browser alone is not sufficient protection.
 
 ---
 
 ## Environment Configuration
 
-### Required Environment Variables
+SaeedStore uses environment variables to keep application configuration separate from source code.
 
-| Variable      | Description              | Local Development |
-| ------------- | ------------------------ | ----------------- |
-| `DB_HOST`     | Database server hostname | `localhost`       |
-| `DB_NAME`     | Database name            | `khanstore`       |
-| `DB_USER`     | Database username        | `root`            |
-| `DB_PASSWORD` | Database password        | Empty by default  |
-| `APP_ENV`     | Application environment  | `development`     |
+The application expects the following variables:
 
-### Development Environment
+| Variable | Purpose | Local Value |
+|---|---|---|
+| `DB_HOST` | MySQL server hostname | `localhost` |
+| `DB_NAME` | Database name | `khanstore` |
+| `DB_USER` | Database username | `root` |
+| `DB_PASSWORD` | Database password | Empty |
+| `APP_ENV` | Application environment | `development` |
+
+### Development Configuration
 
 ```env
 APP_ENV=development
@@ -349,7 +251,7 @@ DB_USER=root
 DB_PASSWORD=
 ```
 
-### Production Environment
+### Production Configuration
 
 ```env
 APP_ENV=production
@@ -360,198 +262,342 @@ DB_USER=your_database_user
 DB_PASSWORD=your_secure_database_password
 ```
 
-**Important:** Supply production credentials through your hosting environment. Do not commit actual credentials to GitHub.
+**Keep credentials private.** Never commit production database passwords or other sensitive configuration to GitHub.
 
-The local administrator password recovery utility is restricted to development mode and localhost.
+The environment variables must be available to PHP through the web server or hosting environment.
+
+---
+
+## Getting Started
+
+Follow these steps to run SaeedStore on your local machine.
+
+### Prerequisites
+
+Before getting started, install:
+
+- PHP 8.1 or newer.
+- MySQL 8.0 or newer, or MariaDB 10.4 or newer.
+- PHP MySQLi extension.
+- Apache or another PHP-compatible web server.
+- Git.
+- XAMPP, WAMP, or Laragon (optional).
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/saee097/SaeedStore.git
+```
+
+### 2. Open the Project Directory
+
+```bash
+cd SaeedStore
+```
+
+### 3. Create the Database
+
+Open your MySQL client and execute:
+
+```sql
+CREATE DATABASE khanstore;
+```
+
+### 4. Import the Database
+
+Using the MySQL command-line client:
+
+```bash
+mysql -u root -p khanstore < database/khanstore.sql
+```
+
+Alternatively, use phpMyAdmin:
+
+1. Open phpMyAdmin.
+2. Select the `khanstore` database.
+3. Choose the Import option.
+4. Select `database/khanstore.sql`.
+5. Start the import.
+6. Verify that the database tables have been created.
+
+### 5. Configure Database Credentials
+
+Set the required environment variables:
+
+```env
+DB_HOST=localhost
+DB_NAME=khanstore
+DB_USER=root
+DB_PASSWORD=
+APP_ENV=development
+```
+
+For local XAMPP installations, the default MySQL root password may be empty, depending on your configuration.
+
+### 6. Start Apache and MySQL
+
+If you're using XAMPP:
+
+1. Open the XAMPP Control Panel.
+2. Start Apache.
+3. Start MySQL.
+4. Confirm that both services are running.
+
+### 7. Open SaeedStore
+
+Place the project inside the Apache `htdocs` directory.
+
+For example:
+
+```text
+C:\xampp\htdocs\SaeedStore
+```
+
+Open the application:
+
+```text
+http://localhost/SaeedStore/
+```
+
+You can now test the application in your local browser.
 
 ---
 
 ## Local Development
 
-For local development, you can use:
+SaeedStore can be developed using several PHP-compatible local environments:
 
-- XAMPP.
-- WAMP.
-- Laragon.
-- A manually configured Apache and MySQL environment.
+- XAMPP
+- WAMP
+- Laragon
+- Apache with a separately configured MySQL server
 
-### Recommended Workflow
+### Development Workflow
 
-1. Start your local web server.
-2. Start MySQL.
-3. Verify database connectivity.
+1. Start the web server and database service.
+2. Confirm that the database is accessible.
+3. Configure the required environment variables.
 4. Set `APP_ENV=development`.
 5. Open the application in your browser.
 6. Test customer and administrator workflows.
-7. Check PHP and database errors during development.
+7. Review PHP errors and database responses during development.
+
+### Local Administrator Recovery
+
+The project's administrator password recovery utility is intended exclusively for local development.
+
+It is available only when:
+
+```env
+APP_ENV=development
+```
+
+It must also be accessed from localhost.
+
+Do not attempt to enable this utility in production.
+
+---
+
+## Security
+
+Security matters particularly in an e-commerce application because the system may handle customer accounts, uploaded files, and database records.
+
+The following practices should be followed when developing and deploying SaeedStore.
+
+### Security Recommendations
+
+| Area | Recommended Practice |
+|---|---|
+| Database access | Use a dedicated database account |
+| Credentials | Store outside source control |
+| SQL queries | Use prepared statements |
+| Passwords | Use PHP password hashing functions |
+| Authentication | Validate sessions server-side |
+| Authorization | Check permissions on protected operations |
+| File uploads | Validate file types, sizes, and content |
+| Sessions | Configure secure session cookies |
+| HTTPS | Enforce encrypted connections |
+| Error handling | Avoid exposing internal errors in production |
+| Backups | Protect database and uploaded files |
+
+### Security Checklist
+
+- [ ] Do not expose database credentials.
+- [ ] Avoid using the MySQL root account in production.
+- [ ] Use prepared statements for database operations.
+- [ ] Validate incoming user data on the server.
+- [ ] Use secure password hashing.
+- [ ] Restrict administrator functionality.
+- [ ] Configure secure session cookies.
+- [ ] Validate product image uploads.
+- [ ] Disable detailed error output in production.
+- [ ] Use HTTPS.
+- [ ] Back up important application data.
+
+These are production security requirements and recommendations; they should not be interpreted as confirmation that every control is already implemented.
 
 ---
 
 ## Production Deployment
 
-SaeedStore can be deployed to PHP-compatible shared hosting or a VPS.
+SaeedStore can be deployed to a PHP-compatible hosting provider or VPS.
 
-### Deployment Requirements
+### Hosting Requirements
 
-- PHP 8.1+.
-- MySQL 8.0+ or MariaDB 10.4+.
-- PHP MySQLi extension.
-- Configured production database.
-- HTTPS-enabled domain.
-- Appropriate file and directory permissions.
+| Requirement | Minimum |
+|---|---|
+| PHP | 8.1+ |
+| MySQL | 8.0+ |
+| MariaDB | 10.4+ |
+| PHP extension | MySQLi |
+| Web server | Apache or compatible PHP server |
+| Security | HTTPS |
 
-### Deployment Steps
+### Deployment Process
 
-1. Upload the project files to your hosting environment.
-2. Create a production MySQL database.
-3. Create a dedicated database user.
-4. Import `database/khanstore.sql`.
-5. Configure production environment variables.
-6. Set `APP_ENV=production`.
-7. Configure HTTPS and secure session cookies.
-8. Verify application and database connectivity.
-9. Test customer and administrator functionality.
-10. Configure database and uploaded-file backups.
+1. Prepare your production hosting environment.
+2. Upload the project files.
+3. Create a production database.
+4. Create a dedicated database user.
+5. Import `database/khanstore.sql`.
+6. Configure production database credentials.
+7. Set `APP_ENV=production`.
+8. Configure HTTPS.
+9. Configure secure session cookies.
+10. Verify database connectivity.
+11. Test the storefront and administrator dashboard.
+12. Configure regular database and uploaded-file backups.
 
-### Production Security Checklist
+### Production Configuration
 
-- [ ] Production database credentials configured.
-- [ ] Dedicated database user created.
-- [ ] Database root credentials not used.
-- [ ] HTTPS enabled.
-- [ ] Secure session cookies configured.
-- [ ] Development recovery utility unavailable.
-- [ ] Database backups configured.
-- [ ] Product upload handling reviewed.
-- [ ] Payment and order processing reviewed.
-- [ ] Error reporting configured appropriately.
+```env
+APP_ENV=production
 
-### Important Production Notes
+DB_HOST=your_database_host
+DB_NAME=your_production_database
+DB_USER=your_database_user
+DB_PASSWORD=your_secure_database_password
+```
 
-The repository does not configure an external payment gateway, transactional email provider, or automated password recovery service.
+Use your hosting provider's environment configuration rather than committing credentials to the repository.
 
-These integrations must be implemented and tested before enabling the associated production workflows or accepting real customer payments.
+### Important Production Considerations
+
+The repository does not currently provide an external payment gateway, transactional email provider, or automated password recovery service.
+
+Before accepting real customer orders or payments, review and test the complete order-processing workflow, payment integration, customer data handling, and recovery mechanisms.
+
+Uploaded product images and database backups should also be included in your production backup strategy.
 
 ---
 
-## Development Guidelines
+## Development Workflow
 
-The following practices are recommended when maintaining the project:
+The project can be maintained through a straightforward Git workflow.
 
-- Write clean and maintainable PHP code.
-- Use prepared SQL statements.
-- Keep database credentials outside source control.
-- Separate database operations from presentation logic where practical.
-- Validate all user-submitted information.
-- Handle database errors appropriately.
-- Maintain consistent naming conventions.
-- Test customer and administrator workflows.
-- Review security before production releases.
-
-### Git Workflow
-
-Create a feature branch:
+### Create a Feature Branch
 
 ```bash
 git checkout -b feature/your-feature-name
 ```
 
-Stage changes:
+### Stage Changes
 
 ```bash
 git add .
 ```
 
-Commit:
+### Commit Changes
 
 ```bash
-git commit -m "feat: implement your feature"
+git commit -m "feat: describe your changes"
 ```
 
-Push:
+### Push to GitHub
 
 ```bash
 git push origin feature/your-feature-name
 ```
 
+Before submitting changes, test the affected functionality and review any security implications.
+
 ---
 
 ## Future Improvements
 
-Potential enhancements for future releases:
+The following are potential improvements for future versions of SaeedStore:
 
 - [ ] Payment gateway integration.
-- [ ] Transactional email integration.
+- [ ] Transactional email notifications.
 - [ ] Automated password recovery.
-- [ ] Advanced product filtering and search.
+- [ ] Advanced product search and filtering.
 - [ ] Customer order tracking.
-- [ ] Shopping cart improvements.
 - [ ] Inventory management.
 - [ ] Product reviews and ratings.
 - [ ] Coupon and discount management.
-- [ ] Advanced sales analytics.
-- [ ] Automated testing.
-- [ ] Improved administration workflows.
+- [ ] Sales and order analytics.
+- [ ] Automated application testing.
+- [ ] Improved administrative workflows.
+- [ ] Enhanced customer account functionality.
 
 ---
 
 ## Contributing
 
-Contributions, suggestions, and improvements are welcome.
+Contributions and suggestions are welcome.
+
+If you would like to improve the project:
 
 1. Fork the repository.
-2. Create a feature branch.
-3. Implement your changes.
-4. Test your implementation.
+2. Create a separate feature branch.
+3. Make your changes.
+4. Test the updated functionality.
 5. Commit your changes.
-6. Submit a pull request with a clear description.
+6. Open a pull request with a clear explanation.
 
-Please follow the existing project structure and development standards.
+Please keep contributions consistent with the existing project structure and coding standards.
 
 ---
 
 ## License
 
-This project is distributed under the **MIT License**, provided that the repository includes the corresponding MIT license file.
+This project is distributed under the **MIT License**, provided that the repository contains the corresponding `LICENSE` file.
 
-See the `LICENSE` file for details.
+See [LICENSE](LICENSE) for the full license terms.
 
 ---
 
 ## Author
 
-\<p align="center">
-&#x20; \<strong>Saeed Ur Rahman\</strong>
-&#x20; \<br/>
-&#x20; Full-Stack Web Developer | PHP | MySQL | React.js | Next.js
-&#x20; \<br/>
-&#x20; Building modern, scalable, and practical web applications.
-\</p>
+<p align="center">
+  <strong>Saeed Ur Rahman</strong>
+  <br/>
+  Full-Stack Web Developer
+  <br/>
+  PHP | MySQL | React.js | Next.js | Node.js
+  <br/>
+  Building practical, responsive, and scalable web applications.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/saee097](https://github.com/saee097)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/saeed-ur-rahman-dev](https://linkedin.com/in/saeed-ur-rahman-dev)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/saee097">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+  <a href="https://linkedin.com/in/saeed-ur-rahman-dev">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
 ## Support the Project
 
-If you find SaeedStore useful:
+If you find SaeedStore useful, consider giving the repository a star, sharing feedback, or contributing improvements.
 
-- Give the repository a star.
-- Fork the project.
-- Report bugs and suggest improvements.
-- Share it with other developers.
+<p align="center">
+  <strong>Built with PHP and MySQL. Focused on practical development and maintainable code.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<strong>Designed with purpose. Built for practical e-commerce. Developed for growth.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<sub>© 2026 Saeed Ur Rahman. All rights reserved under the applicable project license.\</sub>
-\</p>
+<p align="center">
+  <sub>© 2026 Saeed Ur Rahman. See the repository license for usage terms.</sub>
+</p>
